@@ -1,0 +1,11 @@
+{
+  "files": [
+    "electron.vite.config.ts",
+    "src/renderer/src/env.d.ts",
+    "src/types.d.ts"
+  ],
+  "include": [
+    "electron/**/*"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }, { "path": "./tsconfig.web.json" }]
+}
